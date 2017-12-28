@@ -12,7 +12,7 @@
 
 # 3.1.总体架构
 ![基本架构图](http://raw.githubusercontent.com/wiki/zjspp/sissitown/res/picture/搜索基本架构图.png)
-![基本架构图](http://github.com/zjspp/sissitown.wiki.git/res/picture/搜索基本架构图.png)
+![基本架构图](res/picture/搜索基本架构图.png)
 ## 3.2.索引端架构
 
 ## 3.3.检索端架构
